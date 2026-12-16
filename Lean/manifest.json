@@ -1,0 +1,994 @@
+{
+  "format": 1,
+  "snapshot": "94a160060ec67cce81f505c5cea813aa833e7408",
+  "lean": "4.19.0",
+  "lean_commit_prefix": "6caaee842e94",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lake_manifest_lf_sha256": "5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752",
+  "papers": {
+    "warp": {
+      "entry": "Project04.Formal.leCamStrong",
+      "module": "Project04.Formal.LeCamStrong",
+      "tex_lf_sha256": "0b89f5f0032b75b47aa153248bfb53095bbcba444330f4b798bc752c1a5b2d42",
+      "modules": [
+        "Project04.Basics",
+        "Project04.Formal.WalshPathLaw",
+        "Project04.A03.Transport",
+        "Project04.Formal.PosteriorCoupling",
+        "Project04.Formal.PosteriorInverse",
+        "Project04.Formal.FiniteSeparator",
+        "Project04.Formal.FiniteDecisions",
+        "Project04.Formal.PosteriorPartition",
+        "Project04.Formal.WalshTransform",
+        "Project04.Formal.WalshFamily",
+        "Project04.Formal.WalshModel",
+        "Project04.Formal.WalshBarrier",
+        "Project04.Formal.GaussianTail",
+        "Project04.Formal.WalshObstruction",
+        "Project04.Formal.WalshMarginal",
+        "Project04.Formal.WalshSample",
+        "Project04.Formal.ProductContiguity",
+        "Project04.Formal.WalshCovariance",
+        "Project04.Formal.WalshCellMoment",
+        "Project04.Formal.WalshAnyScalar",
+        "Project04.Formal.WalshAnyScore",
+        "Project04.Formal.WalshLogRatio",
+        "Project04.Formal.PosteriorCenter",
+        "Project04.Formal.WalshPosteriorGap",
+        "Project04.Formal.PosteriorFloor",
+        "Project04.Formal.WalshEnvelope",
+        "Project04.Formal.WalshConditions",
+        "Project04.Formal.LeCamNegative",
+        "Project04.Formal.LeCamStrong"
+      ]
+    }
+  },
+  "counts": {
+    "warp": {
+      "modules": 29,
+      "lines": 6215,
+      "module_edges": 50,
+      "mathlib_imports": 42,
+      "declarations": 347,
+      "theorems": 290,
+      "outputs": 340
+    }
+  },
+  "sources": {
+    "Project04.Basics": {
+      "topic": "warp",
+      "source": "Project04/Basics.lean",
+      "sha256": "3c33738b6a552c0626cf3090943531646bf2f744de4502d0cf05220e876b62ab",
+      "code_sha256": "de2715eacadb51aaef9e5f63df00c88455ef0112a167f927882b3693073b1600",
+      "source_sha256_before_export": "3c33738b6a552c0626cf3090943531646bf2f744de4502d0cf05220e876b62ab",
+      "source_git_blob": "1d615ca4fbd95be268e8d94ea75e7930aa3ce1bd",
+      "origin": "snapshot",
+      "comment_lines_edited": [],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "87c0b655d5dc6eae3711f6d15fcff415574690323a2b569dfb29b9b40a83f4da",
+      "frozen_record_sha256": "54be54ef6160661d52c0e21b45029f6fb89e1e69b6aa5f366948532c53e09d61",
+      "frozen_record_git_blob": "d096933cc03381ded1d808dfc7f9598315515ce8",
+      "audit": null,
+      "audit_sha256": null,
+      "imports": [
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+      ],
+      "dependencies": [],
+      "lines": 26,
+      "declarations": 6,
+      "theorems": 0,
+      "outputs": 0
+    },
+    "Project04.Formal.WalshPathLaw": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshPathLaw.lean",
+      "sha256": "441d1fba0ca60b0ac3c9041c825bd65802fdb9e283a662644a52baafd51a08cb",
+      "code_sha256": "b034847f68ad4b90398f43d2abb90ae333d97f87d0c29c8c17d7a9dd99e6e5aa",
+      "source_sha256_before_export": "606aba90b2d38ea5708043f667663efb510eacd680bf8aed3fb6bd5ba9ef4cec",
+      "source_git_blob": "edcf52722b228c2b4ab6b7ff042f0ba2a76325c7",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        4
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "606aba90b2d38ea5708043f667663efb510eacd680bf8aed3fb6bd5ba9ef4cec",
+      "frozen_record_sha256": "f392d032ddfe5df7160d32997bb6be4b3844e959fe707975e030ef2243cde537",
+      "frozen_record_git_blob": "13cc961458bd6124b758295c6acd744fd162b8b9",
+      "audit": "audit/Project04.Formal.WalshPathLaw.txt",
+      "audit_sha256": "592ad4bfc5008e1496b1da6db26cf394535d4acfd65bfd698174579e8a3d6c33",
+      "imports": [
+        "Project04.Basics",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set"
+      ],
+      "dependencies": [
+        "Project04.Basics"
+      ],
+      "lines": 40,
+      "declarations": 1,
+      "theorems": 1,
+      "outputs": 1
+    },
+    "Project04.A03.Transport": {
+      "topic": "warp",
+      "source": "Project04/A03/Transport.lean",
+      "sha256": "c233c1d4a5280a8a3cc209449cb54c38f1fef93e1c45d76015d8a9c90918f5c0",
+      "code_sha256": "2bcb4bea05210b5fe6a7ca10adc46d722734e2e3b0dd008802a2e51fd8642fc6",
+      "source_sha256_before_export": "c01f6dc689f86415bb165e1b73a5150e5557eb693dfb83d6aa77ce33bb331cfd",
+      "source_git_blob": null,
+      "origin": "shared transport",
+      "comment_lines_edited": [],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "c01f6dc689f86415bb165e1b73a5150e5557eb693dfb83d6aa77ce33bb331cfd",
+      "frozen_record_sha256": "8b5a97c569487127a4504925362e02cd08f1d973af76e5e14195a26c83618670",
+      "frozen_record_git_blob": null,
+      "audit": "audit/Project04.A03.Transport.txt",
+      "audit_sha256": "244cae94c571d012de429a9d2b0e75782ca0aa9ba38cc733030fe872170b121c",
+      "imports": [
+        "Project04.Basics",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset"
+      ],
+      "dependencies": [
+        "Project04.Basics"
+      ],
+      "lines": 109,
+      "declarations": 11,
+      "theorems": 10,
+      "outputs": 11
+    },
+    "Project04.Formal.PosteriorCoupling": {
+      "topic": "warp",
+      "source": "Project04/Formal/PosteriorCoupling.lean",
+      "sha256": "0add518cbfde096f1ceb42917c94b55757e45fc14646b4232ccdd71e635deb2f",
+      "code_sha256": "c0d38ba2060281da1e52bb3cd65178d14cec651007b8c44d6df5498b5567f1e2",
+      "source_sha256_before_export": "65c39ba9be2407021ce65d942ec981ee6ecadefbb5293c536ce89ce223d565be",
+      "source_git_blob": "2e7ed867b5bd9f5233e99c3a1f9b500fd1b4056a",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        5
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "65c39ba9be2407021ce65d942ec981ee6ecadefbb5293c536ce89ce223d565be",
+      "frozen_record_sha256": "ae2ff912de01fb3e49058b2537630bdd3bd8630f1b7f031af0db92dbe753608d",
+      "frozen_record_git_blob": "a1ffcc5da599e2546e8c63e094a5805879df9d08",
+      "audit": "audit/Project04.Formal.PosteriorCoupling.txt",
+      "audit_sha256": "331d59fbaf480759c38ac6c46e7e013b56013c70f0ac0a3f2dde851325701200",
+      "imports": [
+        "Project04.A03.Transport",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "dependencies": [
+        "Project04.A03.Transport"
+      ],
+      "lines": 275,
+      "declarations": 16,
+      "theorems": 12,
+      "outputs": 16
+    },
+    "Project04.Formal.PosteriorInverse": {
+      "topic": "warp",
+      "source": "Project04/Formal/PosteriorInverse.lean",
+      "sha256": "1038f79aed1cfcdcf97f4cc6d7e5c60404c82116777fe1a3492a4ef25140d4d7",
+      "code_sha256": "5c8cea6fb36f4979ee010955b047ae775b2cb0d0e77e7b75c73efa6fb1c8f628",
+      "source_sha256_before_export": "2af4285f20e7ecbd705957299974b2fed4049a54788f5bf8c57d16a6b58b57f6",
+      "source_git_blob": "8b294e0bb6b34e50aff8ccac0c6c8ce6134bdb63",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        11,
+        78
+      ],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "2af4285f20e7ecbd705957299974b2fed4049a54788f5bf8c57d16a6b58b57f6",
+      "frozen_record_sha256": "fc27072a204cd2ffeb6d75ad387d2c544f8b6f36b878c26c82b47f9209306dee",
+      "frozen_record_git_blob": "826bbfd83c7d4fb40a021feda18173171137ecc4",
+      "audit": "audit/Project04.Formal.PosteriorInverse.txt",
+      "audit_sha256": "764a98d8ce347a302b59519818b4805df63b664a2b1baa5adcb6f3a91e825e18",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Data.Real.Sqrt",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "dependencies": [],
+      "lines": 217,
+      "declarations": 12,
+      "theorems": 11,
+      "outputs": 12
+    },
+    "Project04.Formal.FiniteSeparator": {
+      "topic": "warp",
+      "source": "Project04/Formal/FiniteSeparator.lean",
+      "sha256": "ffe342bec2183c7570e39eb1144bd4d9478960402fc5bef099b946331508e1a4",
+      "code_sha256": "f8faee0f9e75b5bad494ace42203627c5b361b184d52a5970aae218d1819e03e",
+      "source_sha256_before_export": "05b972a9c2f2f029c68a72abf7965ece8388ee4cee75fb4a4043dd9de14cd694",
+      "source_git_blob": "ef89df69ba2a5b8bc8283829596d137c4a529017",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        9,
+        10
+      ],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "05b972a9c2f2f029c68a72abf7965ece8388ee4cee75fb4a4043dd9de14cd694",
+      "frozen_record_sha256": "d540087080ba7c83741496951f4acc77ece41b6d16ecf1ff79b55dc4af662ecb",
+      "frozen_record_git_blob": "641e8a439df0d00090b2496238201beec2341107",
+      "audit": "audit/Project04.Formal.FiniteSeparator.txt",
+      "audit_sha256": "9f07a12fc9d8f0d58b75a3a387cc8150dac61956b5d8219eaf66e8dc872903f8",
+      "imports": [
+        "Mathlib.Analysis.NormedSpace.HahnBanach.Separation",
+        "Mathlib.Analysis.Normed.Module.Convex",
+        "Mathlib.Algebra.BigOperators.Pi",
+        "Mathlib.Algebra.Order.Module.OrderedSMul",
+        "Mathlib.Topology.Order.OrderClosed",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "dependencies": [],
+      "lines": 120,
+      "declarations": 4,
+      "theorems": 4,
+      "outputs": 4
+    },
+    "Project04.Formal.FiniteDecisions": {
+      "topic": "warp",
+      "source": "Project04/Formal/FiniteDecisions.lean",
+      "sha256": "e95457396545189b648ff0fdcb83c8d27eab562e36cf43c9f0987b862a8d0a8a",
+      "code_sha256": "020e594ad9598ccd8b4a43cefa5651d82aee16310b5a1846c80867f28e38dd6a",
+      "source_sha256_before_export": "395fa0aabd2d0a80f690f56fa8b69d7d8747c7a67426334cd0c92f032d3a1fa6",
+      "source_git_blob": "736e1c530549002e8eaf9ba15b057026c234bf45",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        281,
+        282,
+        283,
+        462,
+        463,
+        697
+      ],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "395fa0aabd2d0a80f690f56fa8b69d7d8747c7a67426334cd0c92f032d3a1fa6",
+      "frozen_record_sha256": "b9f7b827ed98a582bd9051b142c3089c200fb5883b821d7fe821d72e8fd03084",
+      "frozen_record_git_blob": "b6cb54b5a496f9baf1b53bf7c0821e5658032aab",
+      "audit": "audit/Project04.Formal.FiniteDecisions.txt",
+      "audit_sha256": "bb0b43569b7bbe3a69cd609f702168105adfb904e724ea66d3c79e7beadd3275",
+      "imports": [
+        "Project04.Formal.PosteriorCoupling",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Project04.Formal.FiniteSeparator",
+        "Mathlib.Data.Fintype.Powerset",
+        "Mathlib.Analysis.Convex.Topology"
+      ],
+      "dependencies": [
+        "Project04.Formal.PosteriorCoupling",
+        "Project04.Formal.FiniteSeparator"
+      ],
+      "lines": 780,
+      "declarations": 38,
+      "theorems": 31,
+      "outputs": 38
+    },
+    "Project04.Formal.PosteriorPartition": {
+      "topic": "warp",
+      "source": "Project04/Formal/PosteriorPartition.lean",
+      "sha256": "e8e3d81c6b248304e05cd4494af1c9cb074d25b47701edd9d93d1595cc871a46",
+      "code_sha256": "10188b5f40e398daebffed5d1716ea8fdddbb030ce7b55c4465a04fc780e1f4a",
+      "source_sha256_before_export": "a0dfdd807d7a284301790f36e56c2bea68d1b8092e6c9644b06d5029ec1838ba",
+      "source_git_blob": "6c727dc60255ac44fac1a22292210ecdc60dafca",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        148,
+        209,
+        351,
+        473,
+        474,
+        557
+      ],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "a0dfdd807d7a284301790f36e56c2bea68d1b8092e6c9644b06d5029ec1838ba",
+      "frozen_record_sha256": "53e1838c5be7b620f2bfa9edd0f86fe2c3ee07bae1e44ae0179adf9961c2118c",
+      "frozen_record_git_blob": "3cd5be28d0d0aae0814fb6ee5af094f79144bdf9",
+      "audit": "audit/Project04.Formal.PosteriorPartition.txt",
+      "audit_sha256": "db276784f9ce6b1f21ec501cf817c2575cf6daa9ac17a67c229e280abbaf41a5",
+      "imports": [
+        "Project04.Basics",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Data.Real.Archimedean",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Real",
+        "Mathlib.Tactic.Linarith",
+        "Project04.Formal.WalshPathLaw",
+        "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+        "Mathlib.MeasureTheory.Measure.Real",
+        "Project04.Formal.PosteriorCoupling",
+        "Project04.Formal.PosteriorInverse",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.MeasureTheory.Measure.Prod",
+        "Project04.Formal.FiniteDecisions"
+      ],
+      "dependencies": [
+        "Project04.Basics",
+        "Project04.Formal.WalshPathLaw",
+        "Project04.Formal.PosteriorCoupling",
+        "Project04.Formal.PosteriorInverse",
+        "Project04.Formal.FiniteDecisions"
+      ],
+      "lines": 619,
+      "declarations": 19,
+      "theorems": 19,
+      "outputs": 19
+    },
+    "Project04.Formal.WalshTransform": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshTransform.lean",
+      "sha256": "5ddbbd6b1090692285aca3a6d9a6b5a83429bf60971b914c8d303fa6fba0b186",
+      "code_sha256": "e013d3c50c0acbe6a08acfb16665ecd2297c24f41195606473241850ab64e8f8",
+      "source_sha256_before_export": "aaed208b86cb046d74afb956e8496201c1ba94fdf5d77994a69e6d602b4cba53",
+      "source_git_blob": "61441d41db20b58ae42d473e091e19c1e36fee2f",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        7
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "aaed208b86cb046d74afb956e8496201c1ba94fdf5d77994a69e6d602b4cba53",
+      "frozen_record_sha256": "eab1da2b91dc0d78515bc9e29214143bf081fb727fff50702ea0d0f8c5fa1753",
+      "frozen_record_git_blob": "a87af5d1bc79f5f9131aa76d1ecbfe7ef3c41f0d",
+      "audit": "audit/Project04.Formal.WalshTransform.txt",
+      "audit_sha256": "5e4f851261c7adfd40e85fc0d9aaa69044da70079c0bd354cb6d9d026a416074",
+      "imports": [
+        "Project04.Basics",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Data.Real.Sqrt",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "dependencies": [
+        "Project04.Basics"
+      ],
+      "lines": 162,
+      "declarations": 18,
+      "theorems": 12,
+      "outputs": 18
+    },
+    "Project04.Formal.WalshFamily": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshFamily.lean",
+      "sha256": "54316274f8b222f14be5775eeab7835755a2ed12b5d8adf5a380ee06a2a21482",
+      "code_sha256": "81fae9630a89b5fdb6ee4856445ee511040c9534085c3f462599119cca85664a",
+      "source_sha256_before_export": "a7a3c9c2cad927d2adb083bd4b9ffa5aef7a48f79b24884d671ba8180707b083",
+      "source_git_blob": "ded46409afbd0c640b68ac66c53f7b2067d12512",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        7
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "a7a3c9c2cad927d2adb083bd4b9ffa5aef7a48f79b24884d671ba8180707b083",
+      "frozen_record_sha256": "7d1ea3773566342dca9eb4edf3faed278742925dbdb03aade9da569742f1cd99",
+      "frozen_record_git_blob": "0d8547bc455115a80c7614e9129c72d7026a8b64",
+      "audit": "audit/Project04.Formal.WalshFamily.txt",
+      "audit_sha256": "0bfcb9d20ac577fafab7907ebe14034fe1f82fdd97d47fb1d2f764ccffa27125",
+      "imports": [
+        "Project04.Formal.WalshTransform",
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.EquivFin",
+        "Mathlib.Logic.Equiv.Basic",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshTransform"
+      ],
+      "lines": 163,
+      "declarations": 18,
+      "theorems": 13,
+      "outputs": 18
+    },
+    "Project04.Formal.WalshModel": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshModel.lean",
+      "sha256": "859e19f471141788fbe3084b28770abd1acebd90bbb75e5d7fa3cd8c748a91b7",
+      "code_sha256": "90919bee0e3085a26927815c24732841962bfde12195f5f6fdd48bd60c210954",
+      "source_sha256_before_export": "a8c0449d8c053a192b52a519edee313899300522c75e1e8ec1557f3c98909d80",
+      "source_git_blob": "7f7282b660360aacc69c0bc80907d296d4bd1020",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        6
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "a8c0449d8c053a192b52a519edee313899300522c75e1e8ec1557f3c98909d80",
+      "frozen_record_sha256": "28bc0bd65992eac496cf9b0440621e46c62ef1b8b60e89bfcdb4808b6c14f210",
+      "frozen_record_git_blob": "7696ea37c68e5a24e77a95c70071ccdfe37d1481",
+      "audit": "audit/Project04.Formal.WalshModel.txt",
+      "audit_sha256": "a00751034fd964c2853a4b78946c32b5f5978c58728db2c0b2d065999fe6555b",
+      "imports": [
+        "Project04.Formal.WalshFamily",
+        "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+        "Mathlib.Data.Real.Archimedean",
+        "Mathlib.Algebra.BigOperators.Field"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshFamily"
+      ],
+      "lines": 233,
+      "declarations": 20,
+      "theorems": 15,
+      "outputs": 20
+    },
+    "Project04.Formal.WalshBarrier": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshBarrier.lean",
+      "sha256": "7568c286af7055119a53c1565750a1da6334c787d2f376ba2f24487afd36826d",
+      "code_sha256": "bb07e96a18ee04675673fece912349847842b5eacfc3a7d9051c5d5111d5c135",
+      "source_sha256_before_export": "0a4e063a4c519241ad318b87e95c166daba77e18fc4271dbde88261e73c3114b",
+      "source_git_blob": "fc9b8eb7e161e1b1557c98d51a5bc6bf409acb56",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        7
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "0a4e063a4c519241ad318b87e95c166daba77e18fc4271dbde88261e73c3114b",
+      "frozen_record_sha256": "41a63ddb3d844a6b59b12426db1673982be09969dc1934c0e7485838e86633aa",
+      "frozen_record_git_blob": "e746d59907187abd76c47ad14e90f7f908e3dd7b",
+      "audit": "audit/Project04.Formal.WalshBarrier.txt",
+      "audit_sha256": "9c5a5fa6200ec11ea9d840d06d96da7ec787b9671871ac16dcd9da33ffb86619",
+      "imports": [
+        "Project04.Basics",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Mathlib.Data.Real.Sqrt",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "dependencies": [
+        "Project04.Basics"
+      ],
+      "lines": 159,
+      "declarations": 8,
+      "theorems": 8,
+      "outputs": 8
+    },
+    "Project04.Formal.GaussianTail": {
+      "topic": "warp",
+      "source": "Project04/Formal/GaussianTail.lean",
+      "sha256": "254dc2b275600d6f07526412925ed5b56a0a81f08d196d8997417faa08f1e8fe",
+      "code_sha256": "cb21a5e64ce91cceb0a896d69c0bd0c0f0bd96da742cdfa5f4f30b6296a5df5a",
+      "source_sha256_before_export": "05bb511664d2fc6d6b9b078c2446887aaa3744b88ecd2694aba3c73d31f08c5d",
+      "source_git_blob": "1b33633a35036106c5250c164855db63ea2cbfd7",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        3
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "05bb511664d2fc6d6b9b078c2446887aaa3744b88ecd2694aba3c73d31f08c5d",
+      "frozen_record_sha256": "1b30cb315b8732bdd069c12787fda91098362e94c9e3c8d5286fa017e75e599a",
+      "frozen_record_git_blob": "ecaff52db912aef123ec8da5c9eee321ef9d1419",
+      "audit": "audit/Project04.Formal.GaussianTail.txt",
+      "audit_sha256": "9325cffb558670c7ac538d942ca0160bd4be07232f4d05c2683644a0a9c173ee",
+      "imports": [
+        "Mathlib.Probability.Distributions.Gaussian"
+      ],
+      "dependencies": [],
+      "lines": 91,
+      "declarations": 9,
+      "theorems": 9,
+      "outputs": 9
+    },
+    "Project04.Formal.WalshObstruction": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshObstruction.lean",
+      "sha256": "32f26bef3c19deb9fd18eaf10ea541f7056e099dd86eee392057f8b9eb737561",
+      "code_sha256": "7cf0596234d23382f2fb040194d805b1d3a47b75ef9525d38d2b37d94330daa6",
+      "source_sha256_before_export": "2e639eac9151c1602203fe0bcb93cdecddebe80e849b14928f6417d6ea2137ba",
+      "source_git_blob": "2d31ae366dc5822e1092cb6c0e911398ef130f97",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        5
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "2e639eac9151c1602203fe0bcb93cdecddebe80e849b14928f6417d6ea2137ba",
+      "frozen_record_sha256": "2a0d6760515b5f8214e0c6e43d580ff739cf29b7cd8eb90bea499767b6d25c78",
+      "frozen_record_git_blob": "be1a1fa4d0cc422a572e0c803bef6514411afe54",
+      "audit": "audit/Project04.Formal.WalshObstruction.txt",
+      "audit_sha256": "2c2dbf899c6f514b8197ddbbf39714669eeb5fdca8ae6a590e783220147572fe",
+      "imports": [
+        "Project04.Formal.WalshTransform",
+        "Project04.Formal.WalshBarrier",
+        "Project04.Formal.GaussianTail"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshTransform",
+        "Project04.Formal.WalshBarrier",
+        "Project04.Formal.GaussianTail"
+      ],
+      "lines": 186,
+      "declarations": 9,
+      "theorems": 6,
+      "outputs": 8
+    },
+    "Project04.Formal.WalshMarginal": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshMarginal.lean",
+      "sha256": "43309cbee7b1ddc85410a95f1cb0e4ed09c19383bb45368c09ab66eac1cfe7d0",
+      "code_sha256": "2d0804b048312b0dd3781504500768b0b52f53ca23ab002d313aaae3b99947e2",
+      "source_sha256_before_export": "ad250a91423931dcc0e4ef71470e2105df862264dd45d2f20f37f0ed8dbe4b8d",
+      "source_git_blob": "f48f4bb3fc871e7c5fbd1b06f6da3d4503e2fd99",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        6
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "ad250a91423931dcc0e4ef71470e2105df862264dd45d2f20f37f0ed8dbe4b8d",
+      "frozen_record_sha256": "17b2a79add76378380680ebfb37990d2bcb0e66fd159f4ccf5b336d88e86572b",
+      "frozen_record_git_blob": "c6496c4c7d101a331c3e7da287c77e9727a261a7",
+      "audit": "audit/Project04.Formal.WalshMarginal.txt",
+      "audit_sha256": "0b56b33ac664ebede28d77d990c1f3d8af9565e1d2e887f27b48ed1c145a50ad",
+      "imports": [
+        "Project04.Formal.WalshFamily",
+        "Project04.Formal.WalshObstruction",
+        "Mathlib.Probability.Distributions.Gaussian",
+        "Mathlib.Probability.Independence.Basic"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshFamily",
+        "Project04.Formal.WalshObstruction"
+      ],
+      "lines": 188,
+      "declarations": 10,
+      "theorems": 8,
+      "outputs": 10
+    },
+    "Project04.Formal.WalshSample": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshSample.lean",
+      "sha256": "2095f4928f6baa3af4a0ea7e8514010330e98e87535c3047a3a244816663b414",
+      "code_sha256": "1408273b5c7676fda56c5c274f378cb8b8c18daad33078b729af361c3292b339",
+      "source_sha256_before_export": "0605f0f6abe51428c862b47d6a3e9ea603575c5d1818806d5c757810ee4c785a",
+      "source_git_blob": "54a4336180e49f19c2608c9319743dd518e6bf4d",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        4
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "0605f0f6abe51428c862b47d6a3e9ea603575c5d1818806d5c757810ee4c785a",
+      "frozen_record_sha256": "73eea1c78490b7d703eba0e0644df0f7d66f0db7cd3b7ecb9d7b7e148c620151",
+      "frozen_record_git_blob": "2b2fce9b5e66bbbba0e44eb72eaa8da356920c6c",
+      "audit": "audit/Project04.Formal.WalshSample.txt",
+      "audit_sha256": "42518e241c1b961ddf9d8e981d695615c9d5b9e306146bb4197887b6d51f8ae5",
+      "imports": [
+        "Project04.Formal.WalshModel",
+        "Project04.Formal.WalshMarginal"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshModel",
+        "Project04.Formal.WalshMarginal"
+      ],
+      "lines": 97,
+      "declarations": 8,
+      "theorems": 7,
+      "outputs": 8
+    },
+    "Project04.Formal.ProductContiguity": {
+      "topic": "warp",
+      "source": "Project04/Formal/ProductContiguity.lean",
+      "sha256": "6557d970afd8ab43fea71801f6fd47eafc138e07c4684e5ba222435eac1f240a",
+      "code_sha256": "61b55c43c34c25fec3aac3643f7793a05e7a1292ec6cfdf5bbb4de164af696f7",
+      "source_sha256_before_export": "e1b81641d629702a8b55afd0457e1123ede5d2ad7c02c0204f88e81ab034a507",
+      "source_git_blob": "aa348865ce67add1f182efdbbddce451130140e9",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        9
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "e1b81641d629702a8b55afd0457e1123ede5d2ad7c02c0204f88e81ab034a507",
+      "frozen_record_sha256": "8839a0da7eba551b45102f99d6b14cf4b428b70733eb5c68146749a7c2fb4a94",
+      "frozen_record_git_blob": "7e641a9658b0cc923d9aeefd3cb4f398b5f52cce",
+      "audit": "audit/Project04.Formal.ProductContiguity.txt",
+      "audit_sha256": "61faf8d5cb7a10805644adb52f0bd4bc3903d96fd912d1e2607ac1a117068c46",
+      "imports": [
+        "Project04.Basics",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Data.Real.Sqrt",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "dependencies": [
+        "Project04.Basics"
+      ],
+      "lines": 201,
+      "declarations": 16,
+      "theorems": 13,
+      "outputs": 16
+    },
+    "Project04.Formal.WalshCovariance": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshCovariance.lean",
+      "sha256": "eb0421d14d3d565bd4ee29839302de4d36556d53e80d49052148efa978a0dd14",
+      "code_sha256": "06d53e1b95faa48bfb66fdfd03c3f36e787f391f0d50282dfed3e39d7e5a3e8b",
+      "source_sha256_before_export": "78cbdba70dc5b58a0c3355649cfc8d0643d4388444d73cb0fb52d1247f1d4cc0",
+      "source_git_blob": "6ed735df5ae1725a5788f798fa708862c6ca6011",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        6
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "78cbdba70dc5b58a0c3355649cfc8d0643d4388444d73cb0fb52d1247f1d4cc0",
+      "frozen_record_sha256": "701550bc59ab96928dcaf6857be4bea0fae42ef1b9e899ae608236d71d9403e8",
+      "frozen_record_git_blob": "940ea8ff63aaa98791791e39ed7cf6ebeff0f431",
+      "audit": "audit/Project04.Formal.WalshCovariance.txt",
+      "audit_sha256": "efa6d72864798d6dd54f144e39fdfac84b7f8c49563580132ec4b4ddd2267dee",
+      "imports": [
+        "Project04.Formal.WalshModel",
+        "Project04.Formal.ProductContiguity",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+        "Mathlib.Data.Fintype.BigOperators"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshModel",
+        "Project04.Formal.ProductContiguity"
+      ],
+      "lines": 152,
+      "declarations": 12,
+      "theorems": 11,
+      "outputs": 12
+    },
+    "Project04.Formal.WalshCellMoment": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshCellMoment.lean",
+      "sha256": "ee4214c2c7f7a3a7203c4460c424b2e0e7e53a2bdaa3041ab4da70b83f6c7cb7",
+      "code_sha256": "08549880b247a8798cb22959b1b99d8205b0505ad58d2422f8a8e689b7f3e2f4",
+      "source_sha256_before_export": "3e0ef6936c3058b9a94f7969638250b1fd16748fa0552e40a8d751a3b4fd927e",
+      "source_git_blob": "88b578f6aabecafa8fc738f44214e9c25d3cdece",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        4
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "3e0ef6936c3058b9a94f7969638250b1fd16748fa0552e40a8d751a3b4fd927e",
+      "frozen_record_sha256": "6d5208169cd048510fa3a1bfb1be06ff9e09f381ac0f9c8972f547cc2628e1ff",
+      "frozen_record_git_blob": "8bb19c65f3054790d5bbc9fdb565078248f5c204",
+      "audit": "audit/Project04.Formal.WalshCellMoment.txt",
+      "audit_sha256": "1cf00e7bcf6401fb0aa3dba90b8354e5221ef8fd3bb735da907ea5e0242402ec",
+      "imports": [
+        "Project04.Formal.WalshSample",
+        "Project04.Formal.WalshCovariance"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshSample",
+        "Project04.Formal.WalshCovariance"
+      ],
+      "lines": 88,
+      "declarations": 7,
+      "theorems": 6,
+      "outputs": 7
+    },
+    "Project04.Formal.WalshAnyScalar": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshAnyScalar.lean",
+      "sha256": "e31c22057a212ab00a09af162478a3ee8285456f558d0f543891d427de4a6807",
+      "code_sha256": "5146572a9b0c6cc6070b1e2c3ce6b242aeecd870dad9a214bdb125f400417210",
+      "source_sha256_before_export": "777c8f4665420fc973b504434c3abca4dcd25b50f57a9fc3637499b39efbe877",
+      "source_git_blob": "2389b5760652a9c05a2f555cb79a8915cee73177",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        3
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "777c8f4665420fc973b504434c3abca4dcd25b50f57a9fc3637499b39efbe877",
+      "frozen_record_sha256": "5784c17a9a41e2a42841ac65b4b51b551dd62dc517f4030cf3f9650487a479cc",
+      "frozen_record_git_blob": "d87502ead0381a674e5306cc808b189400935bc5",
+      "audit": "audit/Project04.Formal.WalshAnyScalar.txt",
+      "audit_sha256": "73a1168de3b0fac821de855bd251faa564c145bf137841485cf21c5a76a1cde7",
+      "imports": [
+        "Project04.Formal.WalshObstruction"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshObstruction"
+      ],
+      "lines": 161,
+      "declarations": 9,
+      "theorems": 9,
+      "outputs": 9
+    },
+    "Project04.Formal.WalshAnyScore": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshAnyScore.lean",
+      "sha256": "699dcc7f00f561030cbcaed4c74a09bbd2dc5c8a6c4ba1a0b2107e5af3753eef",
+      "code_sha256": "e431fc332c81bc31fc9c075e630c2728c2069539067723f8367b91dc4d1b51b5",
+      "source_sha256_before_export": "699dcc7f00f561030cbcaed4c74a09bbd2dc5c8a6c4ba1a0b2107e5af3753eef",
+      "source_git_blob": "c0cfaf456ac2d04276d98952f89ca8173062ac8f",
+      "origin": "snapshot",
+      "comment_lines_edited": [],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "699dcc7f00f561030cbcaed4c74a09bbd2dc5c8a6c4ba1a0b2107e5af3753eef",
+      "frozen_record_sha256": "1e508cd08e9d21aa78f368e3db128455771362a113d4a5ef5229c80d13a754b0",
+      "frozen_record_git_blob": "e915505653598e3c60f2e4c91cc0276bdbc0dc8e",
+      "audit": "audit/Project04.Formal.WalshAnyScore.txt",
+      "audit_sha256": "7fafe17e10a2d77a90c6c27fae56e63361638ba0bf29e15634352eda72015c02",
+      "imports": [
+        "Project04.Formal.WalshCellMoment",
+        "Project04.Formal.WalshPathLaw",
+        "Project04.Formal.WalshAnyScalar"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshCellMoment",
+        "Project04.Formal.WalshPathLaw",
+        "Project04.Formal.WalshAnyScalar"
+      ],
+      "lines": 81,
+      "declarations": 2,
+      "theorems": 2,
+      "outputs": 2
+    },
+    "Project04.Formal.WalshLogRatio": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshLogRatio.lean",
+      "sha256": "dafc278adb8b14f47d265baa21e3709f51e2e1f457c926e354d3065e0b97e56b",
+      "code_sha256": "b822f8b0735a7db5c1bff4aa7515935c84fc635951571bcc4c33459e33229fe6",
+      "source_sha256_before_export": "a28cd97f18a0b4c006bdbe5ba65e7e240dd68cfafbcede1b09672c858fb6259c",
+      "source_git_blob": "1c2b2490401465de50a561276b5ab540bbe0c80d",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        7
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "a28cd97f18a0b4c006bdbe5ba65e7e240dd68cfafbcede1b09672c858fb6259c",
+      "frozen_record_sha256": "1fd40e18cb88e21f1d671143a08f160bb93b54aeaee40f162c00657778022646",
+      "frozen_record_git_blob": "fce8ecf52334b52d271e8c938408bfed6a060dc8",
+      "audit": "audit/Project04.Formal.WalshLogRatio.txt",
+      "audit_sha256": "9cfdfa7d6025f4cd66d5f60d0a73e6551685b57f19915d78288b295cb60670d3",
+      "imports": [
+        "Project04.Formal.WalshCovariance",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Algebra.Ring.Commute",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshCovariance"
+      ],
+      "lines": 198,
+      "declarations": 13,
+      "theorems": 11,
+      "outputs": 13
+    },
+    "Project04.Formal.PosteriorCenter": {
+      "topic": "warp",
+      "source": "Project04/Formal/PosteriorCenter.lean",
+      "sha256": "b9ae148c60639cc1b206ee66df00db5a2e1210584baddc9866f4809082c30a28",
+      "code_sha256": "c23bc57db0bc10f0991aac8bd67a9e00d4d8d4c68abc9d98e7cd82e4b1fa7444",
+      "source_sha256_before_export": "e55848e42b601eb737a0ad8f39a15f6c40884aa1f4ec2651b8109431274fb619",
+      "source_git_blob": "592ab6ccae65528c005ec682ea82a527ac6baff7",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        5
+      ],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "e55848e42b601eb737a0ad8f39a15f6c40884aa1f4ec2651b8109431274fb619",
+      "frozen_record_sha256": "37ef990b96c3637f882ec6ee7548b149a2710948de8b6fe3c6bf13c1088be882",
+      "frozen_record_git_blob": "9b800e114429507905b8509bcbb3b9cf36af3dee",
+      "audit": "audit/Project04.Formal.PosteriorCenter.txt",
+      "audit_sha256": "5944effa0e44ca73cf6abb7d380e37ba592cd4caf8ad0c289b622a9b72dc4fb3",
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "dependencies": [],
+      "lines": 65,
+      "declarations": 2,
+      "theorems": 2,
+      "outputs": 2
+    },
+    "Project04.Formal.WalshPosteriorGap": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshPosteriorGap.lean",
+      "sha256": "75548edd3a5ac77bb088a337b2cd3e68b7e41e144adf89d241bcab9ed9c0bf44",
+      "code_sha256": "ee709277e4042081e141a5f9a8ea9acc2b08df7bc7398aaca211419493587528",
+      "source_sha256_before_export": "b6afab19b240a9c62249f5c765816f6495fc40f93ef87bff3b501efc9f76d6b0",
+      "source_git_blob": "985ddae16bacea0008ed1e2c6a205ae5e260c557",
+      "origin": "snapshot",
+      "comment_lines_edited": [],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "b6afab19b240a9c62249f5c765816f6495fc40f93ef87bff3b501efc9f76d6b0",
+      "frozen_record_sha256": "49549ec8f4fb350fdc4dd52ef6ba5b0c717d4823da2ed2895bfcbefe6a3aff9c",
+      "frozen_record_git_blob": "c3b4acd923ce065ad28155204214c234d744160e",
+      "audit": "audit/Project04.Formal.WalshPosteriorGap.txt",
+      "audit_sha256": "6889ee65dcf4c03cfd5374ffec444208a934870359507d9bac327fda7bd98340",
+      "imports": [
+        "Project04.Formal.WalshAnyScore",
+        "Project04.Formal.WalshLogRatio",
+        "Project04.Formal.PosteriorCenter",
+        "Project04.Formal.PosteriorInverse"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshAnyScore",
+        "Project04.Formal.WalshLogRatio",
+        "Project04.Formal.PosteriorCenter",
+        "Project04.Formal.PosteriorInverse"
+      ],
+      "lines": 99,
+      "declarations": 4,
+      "theorems": 3,
+      "outputs": 4
+    },
+    "Project04.Formal.PosteriorFloor": {
+      "topic": "warp",
+      "source": "Project04/Formal/PosteriorFloor.lean",
+      "sha256": "e6e1986984942a1bec14015221e0607b26faf61464c3e8923e9b7177bcbd4f7a",
+      "code_sha256": "00052137cd3842b2163870290b88a9f4efc881e870c6df15a491a3a598eccc20",
+      "source_sha256_before_export": "e6e1986984942a1bec14015221e0607b26faf61464c3e8923e9b7177bcbd4f7a",
+      "source_git_blob": "547d9a3b3b2dd78d0c77c7d3c3ecfe37ebe67cfe",
+      "origin": "snapshot",
+      "comment_lines_edited": [],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "e6e1986984942a1bec14015221e0607b26faf61464c3e8923e9b7177bcbd4f7a",
+      "frozen_record_sha256": "ff744dce9376f5d817b21e4015d5de62ac62d12920c1ce4cb1ce9771c57024c9",
+      "frozen_record_git_blob": "4538a23cacc05e1910f550b8695bf85e3504919f",
+      "audit": "audit/Project04.Formal.PosteriorFloor.txt",
+      "audit_sha256": "0705036ece1f83380c9cc84fd661667edff3e0fef9d5b13ca8828cb43bc1e4bf",
+      "imports": [
+        "Project04.Formal.PosteriorInverse"
+      ],
+      "dependencies": [
+        "Project04.Formal.PosteriorInverse"
+      ],
+      "lines": 113,
+      "declarations": 6,
+      "theorems": 6,
+      "outputs": 6
+    },
+    "Project04.Formal.WalshEnvelope": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshEnvelope.lean",
+      "sha256": "9c4da5e9b21436aba044a790b898feccebe3fc549725a812401a4d2b3081e300",
+      "code_sha256": "05d91f0b2eb2151e5d72d0d7258bf39927bbb9df903346bc82f20011a37d99d4",
+      "source_sha256_before_export": "36a53b89cdd5e28986fa3f6a50d5b65caac1031dcb9f0343b6809beea1975795",
+      "source_git_blob": "f12684cda93bb821d8a203ed3b611d8b63336141",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        228,
+        388,
+        489,
+        640
+      ],
+      "crlf_before_export": 0,
+      "frozen_record_source_sha256": "36a53b89cdd5e28986fa3f6a50d5b65caac1031dcb9f0343b6809beea1975795",
+      "frozen_record_sha256": "480a933e7001c3d1524a5c48ed888f49205a09cf20c7d9a3c7116ac06b492a3b",
+      "frozen_record_git_blob": "78db4a28a7ff88c4f11e8319e9005fdaf6168153",
+      "audit": "audit/Project04.Formal.WalshEnvelope.txt",
+      "audit_sha256": "4c00c0f78aff845113f515bb2ffaa9038dd0c8da92f6814d2a64d411a55b3bfb",
+      "imports": [
+        "Project04.Formal.WalshPosteriorGap",
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Tactic.Convert",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Positivity",
+        "Project04.Formal.PosteriorInverse",
+        "Project04.Formal.WalshAnyScalar",
+        "Project04.Formal.WalshLogRatio",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Project04.Formal.PosteriorFloor"
+      ],
+      "dependencies": [
+        "Project04.Formal.WalshPosteriorGap",
+        "Project04.Formal.PosteriorInverse",
+        "Project04.Formal.WalshAnyScalar",
+        "Project04.Formal.WalshLogRatio",
+        "Project04.Formal.PosteriorFloor"
+      ],
+      "lines": 717,
+      "declarations": 30,
+      "theorems": 27,
+      "outputs": 30
+    },
+    "Project04.Formal.WalshConditions": {
+      "topic": "warp",
+      "source": "Project04/Formal/WalshConditions.lean",
+      "sha256": "a6e51d0e5e2cf2937e881f68c537a14c8809ebc772d727586f0e68decb8e91ef",
+      "code_sha256": "48884c8367d8c64e875536a5bbf63c8a54d833dc9b37608d0cca2d503d153926",
+      "source_sha256_before_export": "2791d1ff3345cae7c32d1a106dbb1c1a0dcb7b241c14f5e4c009e5b756dbfa6a",
+      "source_git_blob": "65a758b1349ac2699c82700d15358def3d267008",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        4
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "2791d1ff3345cae7c32d1a106dbb1c1a0dcb7b241c14f5e4c009e5b756dbfa6a",
+      "frozen_record_sha256": "2943e3d22b6132d27518945f3c8a2b8279de44a8df3ce64fc477b89352fc99d1",
+      "frozen_record_git_blob": "20a2becdb0724cb449313022be7d6def8ae8a695",
+      "audit": "audit/Project04.Formal.WalshConditions.txt",
+      "audit_sha256": "9df52e468fcfb52afe0c41b926a0045ef0ce80df280893cd23baf14b3f42d5a1",
+      "imports": [
+        "Project04.Formal.ProductContiguity",
+        "Project04.Formal.WalshModel"
+      ],
+      "dependencies": [
+        "Project04.Formal.ProductContiguity",
+        "Project04.Formal.WalshModel"
+      ],
+      "lines": 123,
+      "declarations": 7,
+      "theorems": 7,
+      "outputs": 7
+    },
+    "Project04.Formal.LeCamNegative": {
+      "topic": "warp",
+      "source": "Project04/Formal/LeCamNegative.lean",
+      "sha256": "d2cf2fa16638f916479c08b9d13dd53a955b400aae783079bc29feba036bc768",
+      "code_sha256": "44dc94efa07923299c3a8144b1c00d3d6a7ac8608589c821b2986d0b0238a3df",
+      "source_sha256_before_export": "4d02f452491624f7b062f8e826b26001485364fb3c4309ffe6031b3118c60bac",
+      "source_git_blob": "a480fbf6b9a86ec3196c32383995f759cf03ee97",
+      "origin": "snapshot",
+      "comment_lines_edited": [],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "4d02f452491624f7b062f8e826b26001485364fb3c4309ffe6031b3118c60bac",
+      "frozen_record_sha256": "cbeabbe71a35496354c05c70ee28998061efef13965a323429f20351e80e0385",
+      "frozen_record_git_blob": "5873f4edd1bbfdf93695176a3c67815779571925",
+      "audit": "audit/Project04.Formal.LeCamNegative.txt",
+      "audit_sha256": "ecf8d4568702cf3684a704bc7add23b816e5879c4ef111078413d59d3a8ac149",
+      "imports": [
+        "Project04.Formal.PosteriorPartition",
+        "Project04.Formal.WalshEnvelope",
+        "Mathlib.Data.Nat.Log",
+        "Project04.Formal.WalshConditions"
+      ],
+      "dependencies": [
+        "Project04.Formal.PosteriorPartition",
+        "Project04.Formal.WalshEnvelope",
+        "Project04.Formal.WalshConditions"
+      ],
+      "lines": 132,
+      "declarations": 6,
+      "theorems": 4,
+      "outputs": 6
+    },
+    "Project04.Formal.LeCamStrong": {
+      "topic": "warp",
+      "source": "Project04/Formal/LeCamStrong.lean",
+      "sha256": "847664b29582e56e44420517a9c5756f9298972bc0a5eff017328c4565bab0d5",
+      "code_sha256": "02d070923b7870d3de5f36a40e76bbe95dfa1f65b18ceaf60cf92b53eff123a1",
+      "source_sha256_before_export": "a04d058ec11670902ce123d4c914c72b1f7affeab9f0dd3d319d58825c95e97b",
+      "source_git_blob": "f059b8ef824968235ff4a43e15b7f24668404772",
+      "origin": "snapshot",
+      "comment_lines_edited": [
+        83,
+        215,
+        299,
+        494,
+        495
+      ],
+      "crlf_before_export": 1,
+      "frozen_record_source_sha256": "a04d058ec11670902ce123d4c914c72b1f7affeab9f0dd3d319d58825c95e97b",
+      "frozen_record_sha256": "928efeda8071f5bc13b6f1b211c3ae1a77ba972b550f4ac1a0cae033e6d86e8c",
+      "frozen_record_git_blob": "fc2914b7a0ae2457def11d681e01cafc02e201f5",
+      "audit": "audit/Project04.Formal.LeCamStrong.txt",
+      "audit_sha256": "50c34736d566829055e903090b99933956b8eae018cd4f8063a57190084e1764",
+      "imports": [
+        "Project04.Formal.LeCamNegative",
+        "Project04.Formal.WalshEnvelope",
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.MeasureTheory.Integral.Bochner.Set",
+        "Project04.Formal.FiniteDecisions",
+        "Project04.Formal.PosteriorPartition"
+      ],
+      "dependencies": [
+        "Project04.Formal.LeCamNegative",
+        "Project04.Formal.WalshEnvelope",
+        "Project04.Formal.FiniteDecisions",
+        "Project04.Formal.PosteriorPartition"
+      ],
+      "lines": 620,
+      "declarations": 26,
+      "theorems": 23,
+      "outputs": 26
+    }
+  }
+}

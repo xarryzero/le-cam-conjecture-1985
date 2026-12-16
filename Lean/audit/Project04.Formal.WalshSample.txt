@@ -1,0 +1,8 @@
+'Project04.Formal.walshSampleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshSample_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshSample_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshSample_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshSample_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshSample_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshSample_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshSample_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]

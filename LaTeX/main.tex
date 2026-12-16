@@ -1,0 +1,571 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=21.0mm,right=21.0mm,top=22mm,bottom=21.0mm]{geometry}
+\ifdefined\XeTeXversion\else\usepackage[T1]{fontenc}\usepackage{lmodern}\fi
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\expt}{\mathcal E}
+\newcommand{\gaus}{\mathcal G}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\IfFileExists{mathtools.sty}{\usepackage{mathtools}}{}
+
+\definecolor{NoteInk}{RGB}{21,52,80}
+\definecolor{NoteLink}{RGB}{15,74,108}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NoteLink,citecolor=NoteLink,urlcolor=NoteLink,
+  pdfauthor={Kaizhe Zhang and Mingkang Zhao},pdftitle={A bounded counterexample to Le Cam's conjecture on strong Gaussian approximation},pdfdisplaydoctitle=true}
+\setlength{\emergencystretch}{2.7em}
+\setlength{\parindent}{1.35em}
+\setlength{\footskip}{26pt}
+\clubpenalty=7500
+\widowpenalty=7500
+\displaywidowpenalty=5000
+\raggedbottom
+\AddToHook{env/thebibliography/begin}{\small\raggedright}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-2.85ex \@plus -.7ex \@minus -.2ex}{1.25ex \@plus .2ex}%
+  {\normalfont\large\bfseries\color{NoteInk}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-2.3ex \@plus -.55ex \@minus -.2ex}{.9ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries\color{NoteInk}}}
+\renewcommand{\@maketitle}{%
+  \newpage\begingroup\centering
+  {\fontsize{17.4}{21.4}\selectfont\bfseries\color{NoteInk}\@title\par}
+  \vspace{10pt}\@author\par
+  \vspace{6pt}{\color{NoteInk}\hrule height .5pt}\endgroup}
+\makeatother
+\renewenvironment{abstract}{\par\vspace{10pt}\begingroup\small\noindent
+  \textbf{\textcolor{NoteInk}{Abstract.}}\enspace\ignorespaces}%
+  {\par\endgroup\vspace{3pt}}
+\newcommand{\NoteAuthor}{%
+  {\large Kaizhe Zhang\textsuperscript{1,*}\quad and\quad
+   Mingkang Zhao\textsuperscript{2}\par}
+  \vspace{5pt}
+  {\fontsize{9}{11.3}\selectfont
+  \textsuperscript{1}School of Energy and Environment, City University of Hong Kong,\\
+  Tat Chee Avenue, Kowloon, Hong~Kong~SAR,~China\par
+  \vspace{2pt}
+  \textsuperscript{2}School of Physics and Astronomy, Sun Yat-sen University,\\
+  2 Daxue Road, Zhuhai 519082, Guangdong,~China\par
+  \vspace{4pt}
+  \textsuperscript{*}Correspondence \href{mailto:kaizzhang9-c@my.cityu.edu.hk}{kaizzhang9-c@my.cityu.edu.hk} (K.Z.)\qquad
+  \href{mailto:zhaomk5@mail3.sysu.edu.cn}{zhaomk5@mail3.sysu.edu.cn} (M.Z.)\par
+  K.Z. \href{https://orcid.org/0009-0007-5676-122X}{ORCID 0009-0007-5676-122X}\qquad
+  M.Z. \href{https://orcid.org/0009-0003-4485-8092}{ORCID 0009-0003-4485-8092}\par}}
+
+\title{A bounded counterexample to Le Cam's conjecture\\
+on strong Gaussian approximation}
+\author{\NoteAuthor}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Do Le Cam's local conditions (B), (C) and (L) guarantee approximation
+in strong decision distance by some Gaussian experiment?
+We give a negative answer to the i.i.d.\ question in Section~4 of
+Le Cam (1985). At \(n=2^r\) there are \(n\) equiprobable cells under
+the reference law and \(n-1\) balanced sign alternatives. Each
+single-observation direction in (L) is bounded in absolute value by one.
+The strong distance has a common positive lower bound for all
+\(r\ge1\) and all Gaussian experiments in Le Cam's sense, allowing
+any positive semidefinite covariance of the nonreference log
+likelihood ratios. The proof converts decision comparisons into
+one coupling of binary posteriors. Inverting a Walsh
+transform then recovers the nonnegativity constraint in every count
+coordinate. For each fixed bound on the number of actions the distance
+to the canonical Gaussian experiment still tends to zero.
+\end{abstract}
+
+\section{Which Gaussian approximation?}
+
+Suppose we record the cells hit by \(n\) photons and compare the numbers
+in two halves of a map. Each such comparison may have an excellent
+normal approximation. If we replace the entire record, the user can
+choose among many actions after seeing the data. Can one Gaussian
+experiment preserve the optimal performance of every such decision?
+
+Le Cam \cite[pp.~228--229, 238--240, 252--254]{LC} formulated this
+question for local independent and identically distributed observations.
+The Gaussian experiment may itself be chosen afresh at each sample size.
+Le Cam explicitly allowed for a Gaussian approximation different
+from the canonical one \cite[p.~232]{LC}.
+This freedom matters. For example, Nussbaum \cite{Nus} established
+equivalence with a specified white noise model for densities in a
+H\"older ball of exponent greater than \(1/2\), bounded uniformly away
+from zero. Brown and Zhang \cite[Section~3]{BZ} separated prescribed
+experiments at exponent \(1/2\) using many local signs and a loss for
+getting a majority wrong. Their sign family already fits the local
+conditions below. For $n/m\to\lambda\in(0,\infty)$ and a uniform
+reference added, $g_\theta=\sqrt n\,\phi_\theta$ in
+\eqref{eq:root} is uniformly bounded by \cite[Eqs.~(3.1)--(3.7)]{BZ}.
+The density ratios are uniformly $1+O(n^{-1/2})$, so both directions
+of the product likelihood ratios have bounded second moments under
+their respective denominators. On the sign family, subtracting the
+common baseline in white noise gives the canonical shift.
+Ray and Schmidt-Hieber \cite{RS} quantified
+the influence of small densities on such comparisons. The infimum in
+our result ranges over \emph{all} Gaussian experiments in Le Cam's
+sense, leaving both the shift vectors and their dimension free.
+
+\paragraph{Decision distance.}
+Write \(P=(P_i)_{i\in I}\) for a family of observation laws, and let
+\(Q\) be a second experiment on the same labels, possibly on a different
+measurable space. For a prior \(\pi\) of finite support, a nonempty finite
+action set \(A\) and payoffs \(u_i(a)\in[0,1]\), put
+\[
+ V(P,\pi,u)=\sup_D\sum_i\pi_i\E_{P_i}u_i(D),\qquad
+ \Delta(P,Q)=\sup_{\pi,A,u}|V(P,\pi,u)-V(Q,\pi,u)|.
+\]
+Here \(D\) is a measurable decision, and randomization is allowed.
+A maximizing deterministic decision exists by choosing the first
+maximizer of the posterior payoff. Equivalently one integrates the
+maximum of \(\sum_i\pi_i u_i(a)\,dP_i/d\mu\) against a common
+dominating probability \(\mu\) for the prior support.
+For any larger action family and prior support \(J\), choose a finite
+\(\epsilon\)-net of the available vectors \((u_i(a))_{i\in J}\) in the
+sup norm, with its points drawn from those vectors.
+Replacing the pointwise supremum by the maximum on the net changes
+the payoff envelope by at most
+\(\epsilon\sum_{i\in J}\pi_i\,dP_i/d\mu\). Its integral changes by at
+most \(\epsilon\). The same net works for \(Q\), using its laws and
+dominating measure. Thus finite action sets give the distance in
+\cite[p.~228]{LC}.
+There is no uniform bound on \(|A|\) in \(\Delta\).
+Write \(\Delta_b\) for the restriction to \(|A|\le b\).
+Our convention is \(\TV(P_i,P_j)=\sup_B|P_i(B)-P_j(B)|\).
+
+\paragraph{Gaussian experiments.}
+The laws \(Q_i\) are mutually absolutely continuous, and for some state
+\(s\) the log likelihood ratios \(Y_i=\log(dQ_i/dQ_s)\) are jointly
+Gaussian under \(Q_s\). This includes zero variances.
+We may instead use any specified reference \(0\). Indeed, for any finite
+linear combination \(B\) of \(Y_i-Y_0\),
+\[
+ \E_{Q_0}e^{tB}=\E_{Q_s}e^{Y_0+tB}
+  =\exp\!\left(t\{\E_{Q_s}B+\operatorname{Cov}_{Q_s}(Y_0,B)\}
+                  +t^2\Var_{Q_s}(B)/2\right),
+\]
+since \(\E_{Q_s}e^{Y_0}=1\). Thus, under \(Q_0\),
+\begin{equation}\label{eq:rebase}
+ y_i=\log(dQ_i/dQ_0)=T_i-\sigma_i^2/2,\qquad
+ \sigma_i^2=\E_{Q_0}T_i^2 ,
+\end{equation}
+where \(T\) is a centered jointly Gaussian vector. The drift follows from
+\(\E_{Q_0}e^{y_i}=1\). On finite lists this allows any positive
+semidefinite covariance for the nonreference coordinates. A family of
+normal observations with parameter-dependent variances need not have
+Gaussian log likelihood ratios. Write \(\mathfrak G(I)\) for the class
+of Gaussian experiments indexed by \(I\).
+
+\paragraph{The local i.i.d.\ question.}
+At each \(n\) take a reference law \(p=p_0\) for one observation.
+Use mean-zero functions \(g_i\in L^2(p)\), including \(g_0=0\), with
+\begin{equation}\label{eq:root}
+ \sqrt{dp_i/dp}=\sqrt{1-\norm{g_i}_2^2/(4n)}
+                       +g_i/(2\sqrt n)\ \ge 0,\qquad P_i=p_i^{\otimes n}.
+\end{equation}
+The index set \(I=I_n\) and the laws may vary with \(n\).
+For \(h^2(p_i,p_j)=\frac12\int(\sqrt{dp_i/dp}-\sqrt{dp_j/dp})^2\,dp\)
+the three conditions of \cite[Section~4]{LC} are
+\begin{description}
+\item[(B)] \(\sup_{n,i,j} n h^2(p_i,p_j)<\infty\).
+\item[(C)] A reference state dominates all one-observation laws.
+For any sequences \(i_n,j_n\) and events \(B_n\) on the sample spaces,
+\(P_{i_n}(B_n)\to0\) if and only if \(P_{j_n}(B_n)\to0\).
+\item[(L)] For each \(\epsilon>0\),
+\(\sup_{i\in I_n}\int g_i^2\ind_{\{|g_i|>\epsilon\sqrt n\}}\,dp\to0\).
+\end{description}
+
+\begin{theorem}\label{th:main}
+There is a sequence \(\expt_n=(P_i)_{i\in I_n}\) satisfying
+\textup{(B), (C), (L)} with \(|g_i|\le1\) and with
+\(|I_n|=n\) for \(n=2^r\), such that
+\begin{equation}\label{eq:uniform}
+ \inf_{r\ge1}\ \inf_{\gaus\in\mathfrak G(I_{2^r})}
+              \Delta(\expt_{2^r},\gaus)>0 .
+\end{equation}
+In particular no sequence of Gaussian experiments can approximate
+\(\expt_n\) in strong distance. For every fixed \(b\),
+\(\Delta_b(\expt_n,\gaus_n^{\rm can})\to0\), where the canonical
+experiment has \(\E_{Q_0}T_iT_j=\int g_i g_j\,dp\) in
+\eqref{eq:rebase}.
+\end{theorem}
+
+The separating prior and decision problem may depend on the
+candidate Gaussian experiment. Condition (L) tests the listed directions
+only. Taking the supremum over the unit ball of their span would
+change the hypothesis. The fixed-action conclusion follows from
+Le Cam's Theorem~4.2 \cite[p.~254]{LC}. Our direct proof makes the
+dependence on \(b\) explicit.
+
+\section{The experiment and the count constraint}
+
+Put \(m=2^{\lfloor\log_2 n\rfloor}\) and let \(p\) be uniform on
+\(m\) cells. Starting with \(H_1=(1)\), form
+\[
+ H_{2k}=\begin{pmatrix}H_k&H_k\\H_k&-H_k\end{pmatrix}.
+\]
+The first row consists of ones, and induction gives
+\(H_mH_m^\top=m\,\mathrm{Id}\).
+For labels \(i=0,\ldots,m-1\) use the corresponding rows as functions
+\(g_i\) on the cells, replacing the first row by zero. Each remaining
+row has equally many signs of each kind. Its one-observation law in
+\eqref{eq:root} is strictly positive, with
+\[
+ dp_i/dp=1+\lambda_n g_i,\qquad
+ \lambda_n=n^{-1/2}\sqrt{1-1/(4n)}.
+\]
+For example, four cells give three alternatives with signs
+\((+,-,+,-)\), \((+,+,-,-)\) and \((+,-,-,+)\).
+The third sign function is the product of the first two.
+These functions are orthogonal under \(p\) but jointly dependent.
+The same experiment can be realized on the unit interval by using
+equal dyadic cells and drawing uniformly inside each reported cell.
+The within-cell positions have a state-independent conditional law.
+
+For a nonzero row,
+\(h^2(p_i,p)=1-\sqrt{1-1/(4n)}\le1/(4n)\).
+The triangle inequality gives (B), and boundedness gives (L).
+Write \(L_i=dP_i/dP_0\). For \(n\ge2\) and \(i\ne0\),
+\[
+ \E_{P_0}L_i^2=(1+\lambda_n^2)^n\le e,\qquad
+ \E_{P_i}L_i^{-2}=(1-\lambda_n^2)^{-n}\le e^2.
+\]
+The latter follows by averaging the two reciprocal densities and using
+\(-\log(1-t)\le2t\) for \(0\le t\le1/2\).
+Cauchy--Schwarz transfers vanishing event probabilities in both
+directions through the reference state, giving (C).
+
+Define the score \(S_i=n^{-1/2}\sum_{a=1}^n g_i(X_a)\), including
+\(S_0=0\). We first show what prevents a simultaneous approximation of
+these scores. A coupling means a joint law with the two specified
+marginal laws. It can introduce arbitrary dependence between the two
+vectors.
+
+\begin{lemma}\label{lem:wall}
+Suppose \(m=n=2^r\ge2\). For every coupling of \(S\) under \(P_0\)
+with any centered jointly Gaussian \(n\)-vector \(Z\),
+\[
+ \frac1n\sum_{i=0}^{n-1}\E[(S_i-Z_i)^2]
+ \ \ge\ q,\qquad q=\min\{\Phi(-4),1/24\}>0 ,
+\]
+where \(\Phi\) is the standard normal distribution function.
+\end{lemma}
+
+\begin{proof}
+Let \(N_j\) count the observations in cell \(j\), and set
+\(O=H_n/\sqrt n\). The sum of the counts is \(n\), so that even in
+the first coordinate \(S=O(N-\one)\), where \(\one\) is the vector
+of ones. Set \(U=O^\top S\), \(W=O^\top Z\).
+Each \(N_j\) has the binomial law with parameters \(n\) and \(1/n\), so
+\[
+ U_j=N_j-1\ge-1,\qquad \E U_j^2=1-1/n\ge1/2 .
+\]
+If \(\E W_j^2\ge1/4\), then \(\Pr(W_j\le-2)\ge\Phi(-4)\),
+and the squared error on this event is at least one.
+If \(\E W_j^2<1/4\), the inequality
+\((u-w)^2\ge u^2/3-w^2/2\) gives
+\(\E[(U_j-W_j)^2]\ge1/6-1/8=1/24\).
+Orthogonality preserves the sum of squared errors in every realization.
+\end{proof}
+
+For \(n=4\) the first coordinate of \(U\) is half the sum of
+the three nonzero scores. A negative fluctuation below \(-1\) would
+require a negative count. The proof uses all cells simultaneously, so
+the bound survives division by \(n\).
+
+\section{One coupling forced by the decision distance}
+
+We now connect the count constraint to experiments. For a finite family
+of binary comparisons against state \(0\), define the equal-prior
+posterior functions
+\[
+ b_i^P=\frac{dP_i}{d(P_i+P_0)},\qquad
+ b_i^Q=\frac{dQ_i}{d(Q_i+Q_0)}.
+\]
+Choose measurable versions with values in \([0,1]\) everywhere,
+setting the derivatives to zero on any exceptional measurable
+null sets. Take \(b_0^P=b_0^Q=1/2\). Conditioning on cells of a
+finite partition suffices on an arbitrary target space.
+
+\begin{lemma}\label{lem:posterior}
+Suppose \(I\) and the observation set of \(P\) are finite, the latter
+with all subsets measurable. The observation space of \(Q\) may be
+arbitrary. For every \(\eta>\Delta(P,Q)\) there is a single coupling
+of \(X\sim P_0\) and \(Y\sim Q_0\) for which
+\begin{equation}\label{eq:post}
+ \max_{i\in I}\E\bigl[(b_i^P(X)-b_i^Q(Y))^2\bigr]\le5\eta .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Write \(d=\Delta(P,Q)\). First, for any finite measurable report
+\(C(Y)\) with alphabet \(F\) and laws \(q_i\) under \(Q_i\), there
+is a stochastic matrix \(K\) from the observations of \(P\) to \(F\)
+such that
+\[
+ \max_i\TV(P_i K,q_i)\le d .
+\]
+To see this, form the compact convex set of vectors
+\(v(K)_{i,B}=q_i(B)-(P_iK)(B)\) for all \(i\in I\), \(B\subseteq F\).
+Including both \(B\) and its complement encodes the absolute value in
+total variation. If the claim failed, this set would be disjoint from
+the closed orthant \(v_{i,B}\le d\). Strict separation gives nonnegative weights
+\(w_{i,B}\) summing to one with
+\(\sum_{i,B}w_{i,B}v(K)_{i,B}>d\) for every \(K\).
+Nonnegativity follows because the orthant extends indefinitely down
+each coordinate. Take \(\pi_i=\sum_B w_{i,B}\) and the payoff for
+action \(a\in F\) to be
+\(u_i(a)=\sum_{B\ni a}w_{i,B}/\pi_i\) on positive prior rows,
+zero elsewhere. For every \(K\) we then have
+\[
+ \sum_{i,B}w_{i,B}v(K)_{i,B}
+  =\sum_i\pi_i\bigl(\E_{Q_i}u_i(C(Y))-\E_{P_iK}u_i\bigr).
+\]
+Choose \(K\) optimal for this decision under \(P\).
+Then reporting \(C(Y)\) under \(Q\) would beat that optimum by
+more than \(d\), a contradiction. The same action set \(F\) serves all states.
+Its size may grow with the number of posteriors and the precision
+of the grid used below.
+
+Choose \(C\) by rounding all \(b_i^Q\) to a common finite grid in
+\([0,1]\) with error at most \(h>0\). Write \(z_i(c)\) for the
+rounded values. Given \(X\), draw \(C'\) using the matrix \(K\) above.
+In the binary problem \(0,i\) with equal priors, predict the indicator
+of state \(i\) using squared error. Its conditional mean minimizes risk,
+and the excess risk of any prediction is its mean squared difference
+from that conditional mean. This follows by expanding the square and
+also holds for predictions randomized independently of the state given
+the data. Optimal risks under \(P\) and \(Q\) differ by at most \(d\),
+as grid-restricted risks differ by at most \(d\) and the grid error
+vanishes. Rounding the optimal prediction under \(Q\) costs at most
+\(h^2\). Using \(C'\) in place of \(C\) costs at most \(d\) more,
+since the loss lies in \([0,1]\). Thus for \(i\ne0\)
+\[
+ \E_{(P_0+P_i)/2,K}[(b_i^P(X)-z_i(C'))^2]\le 2d+h^2.
+\]
+Under \(P_0\) the bound doubles.
+
+At state \(0\), couple \(C'\) to \(C''\sim q_0\) with probability of
+disagreement at most \(d\), by matching the common mass of the two
+finite laws. Do this conditionally on \(C'\) alone. Draw \(Y\) from
+\(Q_0\) restricted and normalized on the cell \(C=C''\), using only
+cells of positive \(q_0\)-mass. This gives the required marginals.
+Replacing \(C'\) by \(C''\) increases the squared error expectation by
+at most \(d\). The \(L^2\) triangle inequality gives, for every \(i\ne0\),
+\[
+ \norm{b_i^P(X)-b_i^Q(Y)}_{L^2}\le\sqrt{5d+2h^2}+h .
+\]
+Choosing \(h\) sufficiently small proves \eqref{eq:post}. All the
+posteriors use the same report, matrix and correction.
+\end{proof}
+
+\section{Excluding every Gaussian experiment}
+
+Fix a dyadic \(n\ge2\), write \(P=\expt_n\), and let \(Q\) be any
+Gaussian experiment on the same labels. Set \(d=\Delta(P,Q)\).
+It suffices to treat \(d<1/8\).
+For \(i\ne0\) the exact sample log likelihood is
+\begin{align}
+ x_i=\log L_i&=c_n+\beta_n S_i,\label{eq:affine}\\
+ c_n&=\tfrac n2\log(1-\lambda_n^2)
+       =n\log(1-1/(2n)),\qquad
+ \beta_n=\tfrac{\sqrt n}{2}\log\frac{1+\lambda_n}{1-\lambda_n}.
+ \nonumber
+\end{align}
+This follows by counting the positive and negative signs.
+We have \(|c_n|\le1\), \(1/2\le\beta_n\le2\), using
+\(\lambda\le\frac12\log((1+\lambda)/(1-\lambda))
+\le\lambda/(1-\lambda^2)\) for \(0\le\lambda<1\).
+For \(i=0\) we have \(x_0=0\).
+Since \(\E_{P_0}e^{t S_i}\le e^{t^2/2}\) by
+\(\cosh u\le e^{u^2/2}\), the quantities
+\(\E_{P_0}e^{4|x_i|}\) are uniformly bounded.
+
+A bound for the candidate variances in \eqref{eq:rebase} follows
+from the decision distance itself. Write
+\(\rho(R,S)=\int\sqrt{dR\,dS}\) for affinity. The pointwise minimum
+of two densities and Cauchy--Schwarz applied to the difference of
+their square roots give
+\[
+ 1-\TV(R,S)\le\rho(R,S),\qquad
+ \TV(R,S)\le\sqrt{1-\rho(R,S)^2}.
+\]
+For \(i\ne0\), \(\rho(P_i,P_0)^2=(1-1/(4n))^n\ge3/4\).
+Hence \(\TV(P_i,P_0)\le1/2\). The optimal probability of a correct
+equal-prior binary decision is \((1+\TV)/2\), obtained by choosing
+the larger density. Thus
+\[
+ \TV(Q_i,Q_0)\le1/2+2d\le3/4,\qquad
+ e^{-\sigma_i^2/8}=\E_{Q_0}e^{y_i/2}=\rho(Q_i,Q_0)\ge1/4 .
+\]
+In particular \(\sigma_i^2\le8\log 4\). The Gaussian exponential
+moment formula now gives an absolute constant \(C<\infty\) with
+\begin{equation}\label{eq:envelope}
+ \E_{P_0}e^{4|x_i|}+\E_{Q_0}e^{4|y_i|}\le C
+\end{equation}
+for every coordinate, independently of \(n\) and \(Q\).
+For example, \(C=2e^{36}+4^{48}+4^{80}\) suffices. Indeed,
+\[
+ \begin{aligned}
+  \E_{P_0}e^{4|x_i|}
+    &\le e^4\E_{P_0}(e^{8S_i}+e^{-8S_i})\le2e^{36},\\
+  \E_{Q_0}e^{4|y_i|}
+    &\le\E_{Q_0}(e^{4y_i}+e^{-4y_i})
+      =e^{6\sigma_i^2}+e^{10\sigma_i^2}\le 4^{48}+4^{80}.
+ \end{aligned}
+\]
+
+Use the coupling of Lemma~\ref{lem:posterior} with \(\eta>d\).
+The two posteriors are \(\ell(x_i)\) and \(\ell(y_i)\), where
+\(\ell(t)=e^t/(1+e^t)\). Since
+\(\ell'(t)\ge e^{-|t|}/4\), the mean value theorem gives
+\[
+ |x-y|\le4e^{\max(|x|,|y|)}|\ell(x)-\ell(y)|.
+\]
+Using \(e^{4\max(|x|,|y|)}\le e^{4|x|}+e^{4|y|}\) and
+\(|\ell(x)-\ell(y)|^4\le|\ell(x)-\ell(y)|^2\), Cauchy--Schwarz
+with \eqref{eq:post} and \eqref{eq:envelope} gives
+\[
+ \E[(x_i-y_i)^2]\le16\sqrt{5C\eta}.
+\]
+Center both log likelihoods on this joint space and divide by
+\(\beta_n\). Centering decreases the second moment of their
+difference. Equations \eqref{eq:rebase} and \eqref{eq:affine} yield
+\[
+ \max_i\E[(S_i-T_i/\beta_n)^2]\le64\sqrt{5C\eta}.
+\]
+The vector \(T/\beta_n\) is centered jointly Gaussian with no
+prescribed covariance. Lemma~\ref{lem:wall} gives
+\(q\le64\sqrt{5C\eta}\). Letting \(\eta\downarrow d\) proves
+\[
+ d\ge\min\{1/8,\ q^2/(20480 C)\}>0
+\]
+uniformly, as asserted in \eqref{eq:uniform}. Thus the mean squared
+score error bound \(q\) in Lemma~\ref{lem:wall} yields a uniform
+lower bound on strong decision distance.
+
+\paragraph{Why the whole orthogonal transform matters.}
+Le Cam \cite[Remark~2, p.~252]{LC} considered weighted mean squared
+coupling errors. Expanding the square of a linear
+combination of discrepancies \(D_i=S_i-Z_i\) gives cross terms. For real \(a_i\),
+\[
+ \E\Big[\Big(\sum_i a_iD_i\Big)^2\Big]
+ =\sum_i a_i^2\E D_i^2+2\sum_{i<j}a_i a_j\E D_iD_j .
+\]
+Orthogonality within each vector permits nonzero cross-covariances
+between the vectors.
+Consider the four-cell example with \(n=4\). The first two nonzero
+signs on one observation take the four sign pairs with equal
+probability under \(p\). Thus \(S_1,S_2\) are independent with the
+same nondegenerate distribution function \(F\) under \(P_0\).
+Let \(Z_1,Z_2\) be independent standard normals and put
+\[
+ f(z)=F^{-1}(\Phi(z)),\qquad S_1=f(Z_2),\qquad S_2=f(Z_1),
+\]
+where \(F^{-1}\) is the lower quantile function. Draw the full sample
+from its finite conditional law given these two scores. Set \(Z_0=0\)
+and take a third standard normal \(Z_3\) independent of all the
+variables just constructed. This couples the empirical scores to the
+canonical Gaussian vector and gives
+\[
+ \E[D_1D_2]=-2\E[Z_1 f(Z_1)]<0 .
+\]
+Indeed, for an independent copy \(Z'\) of \(Z_1\),
+\[
+ 2\E[Z_1 f(Z_1)]=\E[(Z_1-Z')(f(Z_1)-f(Z'))]>0
+\]
+because \(f\) is nondecreasing and \(f(Z_1)\) is nonconstant.
+With $\pi_1=\pi_2=1/2$ and $a_1=a_2=2^{-1/2}$, we obtain
+$\E[(a_1D_1+a_2D_2)^2]-\pi_1\E D_1^2-\pi_2\E D_2^2=\E[D_1D_2]<0$.
+This example isolates the cross term in Le Cam's Remark~2.
+Case~2 of \cite[Theorem~4.1]{LC} remains valid.
+Lemma~\ref{lem:wall} uses the full orthogonal transform, which
+preserves the sum of squares pointwise.
+
+\section{What a fixed number of actions can see}
+
+Under the canonical reference law let \(T_0=0\) and let the remaining
+\(T_i\) be independent standard normals. Its likelihood ratios are
+\(M_0=1\) and \(M_i=\exp(T_i-1/2)\) for \(i\ne0\). Orthonormality
+gives precisely the canonical covariance in Theorem~\ref{th:main}.
+
+First restrict the prior to at most \(k\) labels, with \(k\) fixed.
+Along any sequence of lists, pass to a subsequence with fixed
+equality pattern and fixed positions of the reference label.
+Every fixed linear combination of the one-observation signs on the
+list is bounded, centered, and has variance fixed by that pattern.
+The central limit theorem for bounded triangular arrays and the
+Cram\'er--Wold device give joint convergence of the scores to the
+canonical Gaussian vector. Equation~\eqref{eq:affine}, with
+\(c_n\to-1/2\) and \(\beta_n\to1\), gives joint convergence of the
+likelihoods. The second moments of all \(L_i\) and \(M_i\) are at
+most \(e\). After taking convergent subsequences of the priors and
+the payoff matrices with at most \(b\) actions, the expectations
+\[
+  \E_{P_0}\max_{a\in A}\sum_i\pi_i u_i(a)L_i,\qquad
+  \E_{Q_0}\max_{a\in A}\sum_i\pi_i u_i(a)M_i
+\]
+therefore have the same limit. Indeed the maxima are bounded by
+the prior averages of the likelihoods, which have bounded second
+moments by convexity. This proves uniform convergence for these lists
+by the subsequence argument.
+
+For any prior \(\pi\), draw \(k\) labels independently with law
+\(\pi\) and write \(\widehat\pi\) for their empirical distribution.
+For each action, conditionally on the observation, the empirical
+average estimates the corresponding prior sum without bias.
+After integrating over \(P_0\), its mean squared error is bounded by
+\(k^{-1}\sum_i\pi_i\E_{P_0}L_i^2\le e/k\). The change in a maximum
+is at most the sum of the absolute changes over the actions.
+Consequently
+\[
+ \E_{\widehat\pi}|V(P,\pi,u)-V(P,\widehat\pi,u)|\le b\sqrt{e/k}
+\]
+and the same bound holds under \(Q\). Applying the fixed-list result
+to the common empirical prior and then letting \(k\to\infty\) proves
+\(\Delta_b\to0\). This completes the proof of Theorem~\ref{th:main}.
+
+Thus the optimal value of every binary decision transfers with
+uniformly vanishing error. The count constraint becomes decisive
+when the number of available actions can grow with the resolution.
+
+\par\medskip\noindent\makebox[\linewidth]{\parbox{.81\linewidth}{\centering\small\hyphenpenalty=10000\relax AI disclosure. Codex assisted with lean 4 computation checks, literature searches and manuscript Paraphrasing.}}\par
+\begin{thebibliography}{9}
+\bibitem{LC}
+L. Le Cam (1985).
+\href{https://www.numdam.org/article/AIHPB_1985__21_3_225_0.pdf}
+{Sur l'approximation de familles de mesures par des familles gaussiennes}.
+\emph{Annales de l'Institut Henri Poincar\'e, Probabilit\'es et Statistiques}
+\textbf{21}, 225--287.
+
+\bibitem{Nus}
+M. Nussbaum (1996).
+\href{https://pi.math.cornell.edu/~nussbaum/papers/96.pdf}
+{Asymptotic equivalence of density estimation and Gaussian white noise}.
+\emph{Annals of Statistics} \textbf{24}, 2399--2430.
+
+\bibitem{BZ}
+L. D. Brown and C.-H. Zhang (1998).
+\href{https://doi.org/10.1214/aos/1030563986}
+{Asymptotic nonequivalence of nonparametric experiments when the
+smoothness index is \(1/2\)}.
+\emph{Annals of Statistics} \textbf{26}, 279--287.
+
+\bibitem{RS}
+K. Ray and J. Schmidt-Hieber (2018).
+\href{https://doi.org/10.4171/MSL/1-2-1}
+{The Le Cam distance between density estimation, Poisson processes and
+Gaussian white noise}.
+\emph{Mathematical Statistics and Learning} \textbf{1}, 101--170.
+\end{thebibliography}
+\end{document}

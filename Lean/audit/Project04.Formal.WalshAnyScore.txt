@@ -1,0 +1,2 @@
+'Project04.Formal.walshAnyScore_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshAnyScore' depends on axioms: [propext, Classical.choice, Quot.sound]

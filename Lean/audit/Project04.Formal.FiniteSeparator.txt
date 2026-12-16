@@ -1,0 +1,4 @@
+'Project04.Formal.finiteSeparatorRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.finiteSeparatorWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.finiteSeparatorMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.finiteSeparator' depends on axioms: [propext, Classical.choice, Quot.sound]

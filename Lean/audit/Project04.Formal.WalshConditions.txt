@@ -1,0 +1,7 @@
+'Project04.Formal.walshConditions_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshConditions_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshConditions_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshConditions_mutual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshConditions_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshConditions_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshConditions_bcl' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'Project04.Formal.leCamPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.leCamPath_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.leCamNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.leCamDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.LeCamBCL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.leCamCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

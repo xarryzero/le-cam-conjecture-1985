@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using these materials."
+title: "Reproduction package for A bounded counterexample to Le Cam's conjecture on strong Gaussian approximation"
+type: software
+authors:
+- family-names: "Zhang"
+  given-names: "Kaizhe"
+  affiliation: "School of Energy and Environment, City University of Hong Kong"
+  orcid: "https://orcid.org/0009-0007-5676-122X"
+- family-names: "Zhao"
+  given-names: "Mingkang"
+  affiliation: "School of Physics and Astronomy, Sun Yat-sen University"
+  orcid: "https://orcid.org/0009-0003-4485-8092"
+version: "1.0.0"
+date-released: 2026-12-17
+license: CC-BY-4.0
+repository-code: "https://github.com/xarryzero/le-cam-conjecture-1985"
+url: "https://doi.org/10.5281/zenodo.25306765"
+preferred-citation:
+  type: generic
+  title: "A bounded counterexample to Le Cam's conjecture on strong Gaussian approximation"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Kaizhe"
+      affiliation: "School of Energy and Environment, City University of Hong Kong"
+      orcid: "https://orcid.org/0009-0007-5676-122X"
+    - family-names: "Zhao"
+      given-names: "Mingkang"
+      affiliation: "School of Physics and Astronomy, Sun Yat-sen University"
+      orcid: "https://orcid.org/0009-0003-4485-8092"
+  doi: "10.5281/zenodo.25306765"
+  url: "https://doi.org/10.5281/zenodo.25306765"
+  year: 2026
+  month: 12
+  version: "1.0"
+  publisher:
+    name: Zenodo

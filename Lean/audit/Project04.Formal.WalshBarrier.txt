@@ -1,0 +1,8 @@
+'Project04.Formal.walshBarrier_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshBarrier_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshBarrier_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshBarrier_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshBarrier_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshBarrier_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshBarrier_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshBarrier_not_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

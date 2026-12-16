@@ -1,0 +1,4 @@
+'Project04.Formal.walshPosteriorGap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshPathLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshPathLog_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshPosteriorGap' depends on axioms: [propext, Classical.choice, Quot.sound]

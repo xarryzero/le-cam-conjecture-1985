@@ -1,0 +1,6 @@
+'Project04.Formal.posteriorFloor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.posteriorFloor_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.posteriorFloor_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.posteriorFloor_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.posteriorFloor_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.posteriorFloor' depends on axioms: [propext, Classical.choice, Quot.sound]

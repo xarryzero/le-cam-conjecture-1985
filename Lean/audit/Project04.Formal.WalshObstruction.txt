@@ -1,0 +1,8 @@
+'Project04.Formal.walshObstructionCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshObstruction_standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshObstruction_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshObstruction_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshObstruction_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshObstructionCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshObstruction_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Project04.Formal.walshObstruction_diagonal_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+{
+  "scope": "warp",
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "lean_commit_prefix": "6caaee842e94",
+  "modules": 29,
+  "outputs": 340,
+  "entries": [
+    "Project04.Formal.leCamStrong"
+  ],
+  "input_manifest_sha256": "d99d29ec6886b0c4d7c41e0ae6a5d8b9b0a7ec6a4f3ca0a7c1e17c86a5e80ed3"
+}
